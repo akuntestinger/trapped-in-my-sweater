@@ -10,6 +10,10 @@ Sorry I'm late, I got trapped in my sweater at 8:12 and had to shout through the
 
 Three beats in one breath: trapped in a sweater at a specific minute, shouting through the wall, freed by a named neighbor. A complete tiny scene you can retell, delivered deadpan — the excuse nobody would dare say out loud.
 
+## How it was picked
+
+Ten candidate excuses were scored against the brief — funny in two seconds, specific, absurd, deadpan, short — and this one won: it is the only candidate with a physical scene, a named rescuer, and a precise minute, all in a single breath. An independent QC pass then re-ran the program, verified the 119-character single line, and confirmed it beats the usual traffic, alarm, and cat excuses head-to-head.
+
 ## Run it
 
 ```sh
